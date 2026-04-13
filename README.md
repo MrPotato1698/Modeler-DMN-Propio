@@ -1,5 +1,12 @@
 # IBÑ DMN Rules Engine
 
+[![Versión](https://img.shields.io/github/package-json/v/MrPotato1698/Modeler-DMN-Propio)](https://github.com/MrPotato1698/Modeler-DMN-Propio)
+[![Última actualización](https://img.shields.io/github/last-commit/MrPotato1698/Modeler-DMN-Propio?label=%C3%BAltima%20actualizaci%C3%B3n)](https://github.com/MrPotato1698/Modeler-DMN-Propio/commits)
+[![Vercel](https://img.shields.io/badge/vercel-producci%C3%B3n-black?logo=vercel)](https://run-dmn-models.vercel.app/)
+[![Lenguaje](https://img.shields.io/github/languages/top/MrPotato1698/Modeler-DMN-Propio)](https://github.com/MrPotato1698/Modeler-DMN-Propio)
+[![Tamaño](https://img.shields.io/github/repo-size/MrPotato1698/Modeler-DMN-Propio)](https://github.com/MrPotato1698/Modeler-DMN-Propio)
+[![Commits](https://img.shields.io/github/commit-activity/m/MrPotato1698/Modeler-DMN-Propio)](https://github.com/MrPotato1698/Modeler-DMN-Propio/commits)
+
 Motor de reglas de negocio DMN - Sustituyendo Camunda 8 (para solucionar problemas con la asignatura de Modelado de Negocio)
 
 ## Ejecutar en local
@@ -26,6 +33,12 @@ pnpm dev
 ```
 
 4. Abre el navegador en [http://localhost:3000](http://localhost:3000)
+
+## Despliegue en Vercel
+
+Aplicacion desplegada en produccion:
+
+- [https://run-dmn-models.vercel.app/](https://run-dmn-models.vercel.app/)
 
 ## Como usar
 
