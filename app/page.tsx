@@ -182,6 +182,14 @@ export default function Home() {
                 Reemplazando Camunda 8
               </Badge>
               <span className="text-xs">Para presentaciones internas</span>
+              <a
+                href="https://github.com/MrPotato1698/Modeler-DMN-Propio"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs underline underline-offset-2 hover:text-foreground transition-colors"
+              >
+                Repositorio GitHub
+              </a>
             </div>
           </div>
         </div>
